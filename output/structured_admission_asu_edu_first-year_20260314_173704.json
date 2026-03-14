@@ -1,0 +1,823 @@
+{
+  "university": "ASU",
+  "program": "First-year admission requirements",
+  "test_scores": {
+    "duolingo": {
+      "minimum_score": "105",
+      "details": "e\nonline course.\nLearn more about Global Launch\n.\nDuolingo English test\nGraduate minimum score of 105.\nLearn more about the Duolingo test\n.\nEnglish proficiency requirements\nStep\n05\nSubmit your official test scores and any additional materials.",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    "act": {
+      "minimum_score": "48",
+      "details": "",
+      "source": "https://admission.asu.edu/apply/first-year/readmission",
+      "also_reported": {
+        "minimum_score": "59",
+        "source": "https://barretthonors.asu.edu/admissions/first-year-student"
+      }
+    },
+    "sat": {
+      "minimum_score": "1120",
+      "details": "cy courses (4.00 = \"A\")\nACT: 22 (24 nonresidents)\nSAT: 1120 (1180 nonresidents)\nThese are the general university admission requirements. Students who do not meet these aptitude requirements may be reviewed individually before a final admission decisi",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    }
+  },
+  "gpa": {
+    "minimum": "2.50",
+    "scale": "4.0",
+    "details": "sfer students must have a minimum 2.50 cumulative GPA (a \"C+\" or better where \"A\"=4.00). Some majors have higher admission requirements. To find the requirements for your specific program, please visit\nASU's Degree Search\n.",
+    "source": "https://admission.asu.edu/apply/international/transfer"
+  },
+  "deadlines": [
+    {
+      "type": "deadline",
+      "date": "July 21, 2025",
+      "source": "https://admission.asu.edu/apply/international/transfer"
+    },
+    {
+      "type": "deadline",
+      "date": "May 1, 2025",
+      "source": "https://admission.asu.edu/apply/international/first-year"
+    },
+    {
+      "type": "deadline",
+      "date": "May 1, 2026",
+      "source": "https://admission.asu.edu/apply/international/first-year"
+    },
+    {
+      "type": "deadline",
+      "date": "June 1",
+      "source": "https://admission.asu.edu/apply/first-year/readmission"
+    },
+    {
+      "type": "deadline",
+      "date": "May 1",
+      "source": "https://admission.asu.edu/apply/first-year/readmission"
+    },
+    {
+      "type": "priority date",
+      "date": "April 1, 2026",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "type": "Arizona Promise Program priority date",
+      "date": "April 1, 2026",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "type": "deadline",
+      "date": "November 1, 2025",
+      "source": "https://barretthonors.asu.edu/admissions/first-year-student"
+    },
+    {
+      "type": "deadline",
+      "date": "January 15, 2026",
+      "source": "https://barretthonors.asu.edu/admissions/first-year-student"
+    },
+    {
+      "type": "deadline",
+      "date": "March 15, 2026",
+      "source": "https://barretthonors.asu.edu/admissions/first-year-student"
+    },
+    {
+      "type": "Early Action",
+      "date": "November 1, 2025",
+      "source": "https://barretthonors.asu.edu/admissions/first-year-student"
+    },
+    {
+      "type": "Regular Decision",
+      "date": "January 15, 2026",
+      "source": "https://barretthonors.asu.edu/admissions/first-year-student"
+    }
+  ],
+  "application_fee": {
+    "non_resident": "$115",
+    "source": "https://admission.asu.edu/apply/international/graduate",
+    "details": "dmission application and submit the nonrefundable application fee.\nComplete the application for graduate admission\n, which is for degree, certificate and\nnondegree-seeking prospective students.\nIf you are interested in a program in the Sandra Day O'Connor College of Law, visit the college's\nadmission site\nfor the application and instructions.",
+    "amount": "$70",
+    "resident": "$50"
+  },
+  "documents_required": [
+    {
+      "document": "Transcript",
+      "details": "nslation of all documents not written in English.\nTranscript requirements\nYou must have one set of official transcripts from every college and university from which you earned a bachelor's degree or h",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "document": "Statement Of Purpose",
+      "details": "These may include a statement of purpose or writing sample, portfolio,\ncurriculum vitae\n, biographical sketch or resume, etc.",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "document": "Resume",
+      "details": "tfolio,\ncurriculum vitae\n, biographical sketch or resume, etc. Many support materials are uploaded as part of the online application for admission.",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "document": "Curriculum Vitae",
+      "details": "tatement of purpose or writing sample, portfolio,\ncurriculum vitae\n, biographical sketch or resume, etc. Many support materials are uploaded as part of the online application for admission.",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "document": "Portfolio",
+      "details": "include a statement of purpose or writing sample, portfolio,\ncurriculum vitae\n, biographical sketch or resume, etc. Many support materials are uploaded as part of the online application for admission.",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "document": "Writing Sample",
+      "details": "These may include a statement of purpose or writing sample, portfolio,\ncurriculum vitae\n, biographical sketch or resume, etc.",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "document": "Visa",
+      "details": "ional students are also required to obtain a U.S. visa, which includes submitting a graduate financial guarantee.\nAll international transcripts must be submitted in their original language accompanied",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "document": "I-20",
+      "details": "planning to attend ASU first need to apply for an I-20 in order to apply for an F-1 or J-1 student visa.\nStudent visa info\nAdditional factors by program\nFactors that may also be considered include tes",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "document": "Test Score",
+      "details": "",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "document": "Score Report",
+      "details": "tion from Global Launch.\nTOEFL\nThe official TOEFL score report can be sent directly to ASU from the Educational Testing Service. ASU's TOEFL institutional code is 4007.",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "document": "Degree Certificate",
+      "details": "",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "document": "Affidavit",
+      "details": "GED/HiSet transcripts.\nAffidavit of Completion of Secondary School Education.\nASU accepts hand-delivered official high school transcripts in sealed envelopes from applicants",
+      "source": "https://admission.asu.edu/apply/international/transfer"
+    },
+    {
+      "document": "Diploma",
+      "details": "student\nComparable requirements to a high school diploma\nArizona State University recognizes that educational systems are different across the world.",
+      "source": "https://admission.asu.edu/apply/international/transfer"
+    },
+    {
+      "document": "Personal Statement",
+      "details": "do not require an essay, self-reported grades, or personal statement for either of these options. You need to submit only one application and fee to be considered for admission to ASU.",
+      "source": "https://admission.asu.edu/transfer/apply"
+    },
+    {
+      "document": "Essay",
+      "details": "cation you use to apply, and we do not require an essay, self-reported grades, or personal statement for either of these options.",
+      "source": "https://admission.asu.edu/transfer/apply"
+    },
+    {
+      "document": "Financial Document",
+      "details": "",
+      "source": "https://admission.asu.edu/apply/first-year/admitted/cancel-defer"
+    },
+    {
+      "document": "Recommendation Letter",
+      "details": "",
+      "source": "https://barretthonors.asu.edu/admissions/first-year-student"
+    }
+  ],
+  "english_proficiency": "English proficiency test scores must still be valid\nat the start of the new term and before I-20 is issued.",
+  "additional_requirements": [
+    {
+      "type": "Supplemental information",
+      "details": "The information that is requested in the supplemental information session will differ by degree. In this guide, the admission representative will walk you through how to submit common supplemental material.\nPart 7\nPart 8\nPart 9\nPart 10\nPart 11"
+    },
+    {
+      "type": "Housing portal opens",
+      "details": "ASU's housing portal will open in early January 2026."
+    },
+    {
+      "type": "Enrollment deposit",
+      "details": "ASU's enrollment deposit opens in early October."
+    },
+    {
+      "type": "New Student Orientation Experience",
+      "details": "Through ASU’s New Student Orientation Experience, accessed online atlinks.asu.edu/nsoeor inMy ASU, you will prepare to take classes by completing essential next steps for enrollment.\nThere are three steps as part of the New Student Orientation Experience:\nASU Essentials (opens in October).\nAcademic "
+    },
+    {
+      "type": "Creative Supplement",
+      "details": "A creative supplement of no more than five pages in length is optional. The document must be in PDF or Microsoft Word format and include a brief description of the work, along with a short explanation on how the applicant feels the material enhances their application. Past creative supplements have "
+    }
+  ],
+  "key_sections": [
+    {
+      "heading": "International students",
+      "content": "Select Section",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "heading": "ASU has a rich and vibrant education environment due in large part to our diverse international student community.",
+      "content": "The application process for international students is the same as for domestic students, with the exception of submitting proof of English proficiency. After admission, international students are also required to obtain a U.S. visa, which includes submitting a graduate financial guarantee.\nAll international transcripts must be submitted in their original language accompanied by an official English translation. Translations must be literal, complete versions of the originals and must be translated by a university or government official or an official translation service. You may not complete your own translation.\nWhile not required for admission, submitting required visa forms when you apply expedites the process of obtaining a visa if admission is granted.",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "heading": "Degree requirement",
+      "content": "To be admitted to ASU, you must have earned a bachelor’s degree or higher from a regionally accredited institution in the U.S. or the equivalent of a U.S. bachelor’s degree from an international institution that is officially recognized by that country.",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "heading": "GPA requirement",
+      "content": "Competitive applicants typically have a “B” (3.00 on a 4.00 scale) grade point average in the last 60 semester hours or 90 quarter hours of undergraduate coursework. If you do not meet the minimum GPA requirements, your application may still be considered by the department.",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "heading": "Comparable degree requirements in different countries and territories",
+      "content": "Arizona State University recognizes that education systems are different across the world. To help you determine if your degree is comparable to a U.S. bachelor's degree and to understand the documents that need to be submitted for admission, please review the requirements for the country from which your credential was earned.",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "heading": "How to complete the graduate application",
+      "content": "In the graduate admission video series below, learn how to apply to Arizona State University using the graduate admission application. An ASU admission representative guides you through each section of the application, answering frequently asked questions about the steps to apply.",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "heading": "Degree selection",
+      "content": "One of the final sections of the graduate application is the degree section. If you’re unsure of which major is best for you, we offer resources that might help you decide.\nPart 6",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "heading": "The ASU international graduate student admission process",
+      "content": "Follow these steps to apply to Arizona State University as an international graduate student.",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "heading": "Ensure you meet admission requirements.",
+      "content": "If you are a U.S. citizen or U.S. permanent resident student, see thegraduate admission steps and requirements.\nThe university maintainsminimum standardsfor consideration for admission to graduate degree programs. Applicants should review these university standards as well as application materials and timelines for submitting your application for the degree program of your interest.\nView degree requirements",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "heading": "Complete the graduate admission application and submit the nonrefundable application fee.",
+      "content": "Complete the application for graduate admission, which is for degree, certificate andnondegree-seeking prospective students.If you are interested in a program in the Sandra Day O'Connor College of Law, visit the college'sadmission sitefor the application and instructions. When you complete your application for admission, you will be asked to submit your payment for the application. ASU accepts Visa or Mastercard. The application fee is dedicated to the administrative cost of processing all applications received and is not refundable under any circumstance, regardless of the admission decision, the date of filing, time of review, or if for whatever the reason the application is withdrawn or you are unable to enroll in class.\nApplication fee:International: $115",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "heading": "Have official transcripts sent to Graduate Admission Services.",
+      "content": "Official transcripts are certified copies of official documents from each secondary school, college, university or technical school attended. Records must include courses completed, grades or marks earned, and certificates or degrees awarded. Include a certified English translation of all documents not written in English.",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "heading": "Transcript requirements",
+      "content": "You must have one set of official transcripts from every college and university from which you earned a bachelor's degree or higher sent to ASU. If your school(s) cannot send them directly to ASU, you may send them yourself, making sure they meet one of the following requirements:\nOriginal academic credentials issued by the registrar of the institution attended, bearing the original raised or colored seal of the institution and the signature of the institution’s registrar, academic official or recognized international organization.\nPhotocopies of original academic credentials that have been verified as true copies of the original by a responsible official of the institution attended or by an education representative of the country’s government or embassy. Each page must bear the verifying official’s signature and stamp. Verifying officials include the U.S. consulate/embassy in your home country (e.g., U.S. consulate in India) or country-specific embassy/consulate if you are in the U.S.",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "heading": "Transcript translation",
+      "content": "All international transcripts must be submitted in their original language accompanied by an official English translation. Translations must be literal, complete versions of the originals and must be translated by one of the following:\nIssuing university or college.\nOfficial translation service. Need assistance locating a translation service? Visit the American Translators Association to search for a translator for your target language.atanet.org\nMinistry of Education, consulate or embassy.\nEducation USA (EdUSA).\nThe translation does not take the place of submitting official academic records in the original language. The translation is in addition to the official academic record. Translations may not be completed by the student. Translations certified by a notary public are not acceptable.\nNote: Current ASU students and alumni do not need to request official transcripts from ASU.\nMailinginformationTo expedite the processing of your application, please write your application reference n",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "heading": "Provide evidence of English language proficiency.",
+      "content": "Have your TOEFL, IELTS or PTE score sent directly to ASU, or provide proof of completion from Global Launch.\nThe official TOEFL score report can be sent directly to ASU from the Educational Testing Service. ASU's TOEFL institutional code is 4007. For information about this test and registration procedures, contact ETS at PO Box 6151, Princeton, NJ 08541-6151, USA or visitwww.toefl.org.\nFor information about this test and registration procedures, contact the IELTS Office, University of Cambridge Local Examination Syndicate, 1 Hills Road, Cambridge/CB1 2EU, UK or visitwww.ielts.org.\nFor information about the Pearson Test of English, visitwww.pearsonpte.com.\nGlobal Launch\nASU accepts completion of the Global Launch theOnline or Campus Immersion English Language program, theEnglish for Graduate Admission and Achievementonline self-paced course, or theEnglish Proficiency for Graduate Studies + CEFR Certificateonline course.Learn more about Global Launch.\nDuolingo English test\nGraduate minim",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "heading": "Submit your official test scores and any additional materials.",
+      "content": "Please make sure all additional materials required by your department have been submitted. Even though you have submitted the application online, your application may be considered incomplete until all additional materials are received. Please note that any document ASU receives becomes property of ASU and will not be returned to you.\nOfficial test scoresYour program may require you to have official test scores (such as GRE, GMAT, etc.) sent directly to ASU. Test scores must be received directly from the agency administering the test. Photocopies and faxes are not acceptable. Please note that ASU does not accept the GRE General Test at home.\nAdditional materialsSee your program of interest inDegree Searchor check with the department offering the degree regarding required support materials. These may include a statement of purpose or writing sample, portfolio,curriculum vitae, biographical sketch or resume, etc. Many support materials are uploaded as part of the online application for a",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "heading": "Prepare visa and immigration documentation.",
+      "content": "All international students planning to attend ASU first need to apply for an I-20 in order to apply for an F-1 or J-1 student visa.\nStudent visa info",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "heading": "What you need to apply to graduate school",
+      "content": "All documents must be an original or an attested copy with an original institutional seal and/or signature. Photocopies, notarized copies, faxes or scans are not considered original documents. All documents must be translated into English if not done so already. Documents certified by a notary public are not accepted. Official transcripts are certified copies of official documents from each secondary school, college, university or technical school attended. Original academiccredentials are issued by the registrar of the institution attended, bearing the original raised or colored seal of the institution and the signature of the institution’s registrar, academic official or recognized international organization.",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "heading": "Important admission dates",
+      "content": "The university maintains minimum standards for considerationof admissionto graduate degree programs. Applicants should review these standards and also review standards, application materials and timelines for submitting your application for thedegree program of interest.\nApplication deadlines are set and enforced by academic program offices. Specific deadline information can be found in the program descriptions onDegree Search. Please contact the academic program office offering the program for exceptions.",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "heading": "Frequently asked questions about international graduate admissions",
+      "content": "How do I apply to ASU as an international graduate student?\nTo apply to ASU as an international graduate student you must meet certain university and program requirements, as well as demonstrate proof of English proficiency. Review this page for admission and English proficiency requirements, application procedures and deadlines for graduate students.\nWhat is a financial guarantee?\nA financial guarantee provides evidence that you have sufficient funds available to pay for your studies. All international applicants on an F-1 or J-1 student visa must provide aFinancial Guarantee formdated within the past six months and signed by an authorized bank representative of a recognized sponsoring agency in the U.S. ASU will not process the SEVIS Form I-20 or Form DS-2019 before we receive your financial guarantee.\nCan international students apply for financial aid?\nInternational first-year and transfer F-1 students may be considered for ASU’sNew American University Scholarship. Award amounts ran",
+      "source": "https://admission.asu.edu/apply/international/graduate"
+    },
+    {
+      "heading": "Comparable requirements to a high school diploma",
+      "content": "Arizona State University recognizes that educational systems are different across the world. To help you determine if your academic credentials are comparable to a U.S. high school degree and to understand the documents that need to be submitted for admission,please review the requirements for the country from which your credential was earned.",
+      "source": "https://admission.asu.edu/apply/international/transfer"
+    },
+    {
+      "heading": "Academic requirements",
+      "content": "Transfer students are considered anyone with 12 or more transferable credits completed post high school. Transfer students must have a minimum 2.50 cumulative GPA (a \"C+\" or better where \"A\"=4.00). Some majors have higher admission requirements. To find the requirements for your specific program, please visitASU's Degree Search.\nSome ASU programs may have higher admission and English proficiency requirements and may consider a minimum ACT or SAT score.\nYou must have and present a completed high school diploma or certificate.\nYou must submit official transcripts from every high school, college and university you attended, regardless if a degree was earned.\nFor more information on the process, additional requirements for students with additional credits and other information, visittransfer apply.",
+      "source": "https://admission.asu.edu/apply/international/transfer"
+    },
+    {
+      "heading": "Aptitude requirement",
+      "content": "You must meet one of the following:\nTransfer students with 12–23 transferable credits must also have a minimum 2.50 cumulative transfer GPA and meetfirst-year student admission requirements.\nTransfer students with 24 or more transferable credits must have a minimum 2.50 cumulative transfer GPA.\nTransfer students who have earned an associate degree or higher from a regionally accredited higher education institution must have a minimum 2.00 cumulative GPA (for Arizona residents) or 2.50 cumulative GPA (for nonresidents).\nSome majors have higher admission requirements. To find the requirements for your specific program, please visitASU’s Degree Search.\n“A” = 4.00; ASU accepts college-level courses in which you have earned a “C-” or better.",
+      "source": "https://admission.asu.edu/apply/international/transfer"
+    },
+    {
+      "heading": "Competency requirements",
+      "content": "International students who attended four years of high school in the U.S. are required to meet the competency requirements.\nEnglish:four years (composition/literature based).\nMath:four years (algebra I, geometry, algebra II and one course requiring algebra II as a prerequisite).\nLaboratory science:three years total (one year each from any of the following areas are accepted: biology, chemistry, earth science, integrated sciences, and physics) .\nSocial science:two years (including one year American history).\nForeign language:two years (same language).\nFine arts:one year.\nInternational students who completed high school outside the U.S. are required to meet the following competency requirements:\nMath: four years (algebra I, geometry, algebra II and one course requiring algebra II as a prerequisite).\nLaboratory science:three years total (one year each from any of the following areas are accepted: biology, chemistry, earth science, integrated sciences and physics).",
+      "source": "https://admission.asu.edu/apply/international/transfer"
+    },
+    {
+      "heading": "Important deadlines",
+      "content": "You must submit your application for admission to ASU, along with the application fee, by the deadline specified for each semester. To expedite the evaluation of your application, please remember to submit official transcripts, test scores and supporting credentials along with your application.",
+      "source": "https://admission.asu.edu/apply/international/transfer"
+    },
+    {
+      "heading": "Complete the undergraduate application for admission and pay the nonrefundable application fee.",
+      "content": "Apply online withASU’s Application for Admissionor theCommon Application. ASU accepts only one application. We have no preference between the ASU application and the Common Application. If two applications are submitted, one will be canceled in our system. The application fee is $85 (U.S. Dollars) and is nonrefundable.\nASU’s Application for AdmissionCommon Application",
+      "source": "https://admission.asu.edu/apply/international/transfer"
+    },
+    {
+      "heading": "Have official transcript(s) and examination results sent directly from your school(s) or exam board to Admission Services. Provide English translations of all documents not issued in English.",
+      "content": "Official transcripts are certified copies of official documents from each secondary school, college, university or technical school attended. Records must include courses completed, grades or marks earned, and certificates or degrees awarded. Include a certified English translation of all documents not issued in English.\nFor more detailed information on submission of international transcripts and English translations, please visit ourtranscripts page.\nHigh school transcripts\nIf you have not completed an associate degree or higher from a U.S. regionally accredited university or college, you must submit one of the following:\nOfficial high school transcript with a graduation date.\nOfficial U.S. GED/HiSet transcripts.\nAffidavit of Completion of Secondary School Education.\nASU accepts hand-delivered official high school transcripts in sealed envelopes from applicants. (ASU does not accept faxed high school transcripts.)\nNOTE: Transfer applicants with 24 or more transferable semester credit ",
+      "source": "https://admission.asu.edu/apply/international/transfer"
+    },
+    {
+      "heading": "American university admission reminders and secondary and post-secondary documentation.",
+      "content": "All documents must be an original or an attested copy with an original institutional seal and/or signature. Photocopies, notarized copies, faxes or scans are not considered original documents. All documents must be translated into English if the original is not issued in English.\nNote:Before mailing or sending any documentation, you must fill out an ASU application. Sending documents before doing so will delay the processing of your application. It is also recommended that you include your ASU EMPLID on the envelope of any documents being mailed to ASU.",
+      "source": "https://admission.asu.edu/apply/international/transfer"
+    },
+    {
+      "heading": "Check application status.",
+      "content": "Once you’ve completed all these steps, ASU will review your application. To see if you have any missing items, and to review your admission status and I-20 status, sign in toMy ASUusing your ASURITE User ID, which is sent to you after you apply for admission.",
+      "source": "https://admission.asu.edu/apply/international/transfer"
+    },
+    {
+      "heading": "Submit your student visa application.",
+      "content": "All international students planning to attend Arizona State University will need to first apply for an I-20 in order to apply for an F-1 or J-1 student visa.\nStudent visa info",
+      "source": "https://admission.asu.edu/apply/international/transfer"
+    },
+    {
+      "heading": "Frequently asked questions about international transfer admission",
+      "content": "How do I apply to ASU as an international transfer student?\nTo apply to ASU as an international transfer student, you must meet certain academic requirements, as well as demonstrate proof of English proficiency. Reviewthis pagefor admission and English proficiency requirements, application procedures, and deadlines for undergraduate students.\nHow do I transfer credits to an American university?\nWhen you transfer to ASU from another college or university, the following general standards for transfer credits apply. UseASU transfer toolsto learn how credits will transfer and begin creating your roadmap to graduation.\nHow many credits can be transferred to ASU?\nYou can transfer a maximum of 64 credits from a regionally accredited community, junior or two-year college for courses in which you have earned a “C” (4.00=“A”) or better.\nView more FAQs",
+      "source": "https://admission.asu.edu/apply/international/transfer"
+    },
+    {
+      "heading": "Find an international first-year ASU representative",
+      "content": "Find my rep",
+      "source": "https://admission.asu.edu/apply/international/first-year"
+    },
+    {
+      "heading": "Find your degree program",
+      "content": "Degree search\nReview the requirements and follow the steps below to apply to become an international first-year student at ASU.",
+      "source": "https://admission.asu.edu/apply/international/first-year"
+    },
+    {
+      "heading": "Conditional admission",
+      "content": "ASU may offer conditional undergraduate admission to international applicants to an on-campus program who meet the academic (aptitude) requirements but who are not proficient in English. This offer of conditional admission will give you time to improve your English proficiency before you start classes at ASU. Your conditional admission offer is good for up to three semesters, during which time you mustmeet one of these requirementsto begin your ASU experience.",
+      "source": "https://admission.asu.edu/apply/international/first-year"
+    },
+    {
+      "heading": "Complete the undergraduate application for admission.",
+      "content": "Apply online withASU’s Application for Admissionor theCommon Application. ASU accepts only one application. We have no preference between the ASU application or the Common Application. If two applications are submitted, one will be canceled in our system. Application fees are nonrefundable.\nASU’s Application for AdmissionCommon Application",
+      "source": "https://admission.asu.edu/apply/international/first-year"
+    },
+    {
+      "heading": "Submit the nonrefundable application fee.",
+      "content": "International nonresidents: $85 ($70 for ASU online programs)\nYou can pay using a credit card (Visa or Mastercard) at the time you submit your application or when you log in toMy ASU. Or you can mail a check or money order to Admission Services (payable to Arizona State University) at the address below.\nAdmission Services Applicant ProcessingArizona State UniversityPO Box 871004Tempe, AZ 85287-1004\nIf you applied for admission through theCommon Application, pay the application fee through that application.\nMy ASU",
+      "source": "https://admission.asu.edu/apply/international/first-year"
+    },
+    {
+      "heading": "Secondary and post-secondary documentation.",
+      "content": "All documents must be an original or an attested copy with an original institutional seal and/or signature. Photocopies, notarized copies, faxes or scans are not considered original documents. All documents must be translated into English if the original is not issued in English.\nNote:Before mailing or sending any documentation, you must fill out an ASU application. Sending documents before doing so will delay the processing of your application. It is also recommended that you include your ASU EMPLID on the envelope of any documents being mailed to ASU.",
+      "source": "https://admission.asu.edu/apply/international/first-year"
+    },
+    {
+      "heading": "Submit your ACT or SAT scores (optional).",
+      "content": "ACT or SAT scores are not required for admission, but may be submitted for ASU course placement or as supplemental information. Have your scores sent to ASU fromACTorCollege Boardwhen you register for the test.",
+      "source": "https://admission.asu.edu/apply/international/first-year"
+    },
+    {
+      "heading": "Application deadlines",
+      "content": "You must submit your application for admission to ASU, along with the application fee, by the deadline specified for each semester. To expedite the evaluation of your application, please remember to submit official transcripts, test scores and supporting credentials along with your application.",
+      "source": "https://admission.asu.edu/apply/international/first-year"
+    },
+    {
+      "heading": "Frequently asked questions about international first-year admission",
+      "content": "How do I apply to an American university as an international student?\nTo apply to ASU as an international student, you must meet certain academic requirements, as well as demonstrate proof of English proficiency. Review this page for admission and English proficiency requirements, application procedures, and deadlines for undergraduate students.\nDo I have to know English to study at ASU?\nYes. ASU requires proof of English proficiency from all international student applicants, or applicants whose native language is not English. ASU accepts TOEFL, PTE, IELTS or DuoLingo English test scores, or completion of ASU’s Global Launch English and academic preparation courses as proof of English proficiency.\nWhat is Global Launch?\nGlobal Launch is Arizona State University’s English language and academic preparation unit, providing face-to-face and online English and pathways programs for international students seeking admission to the university.\nView more FAQs",
+      "source": "https://admission.asu.edu/apply/international/first-year"
+    },
+    {
+      "heading": "First-year students",
+      "content": "Select Section",
+      "source": "https://admission.asu.edu/apply/first-year/readmission"
+    },
+    {
+      "heading": "Readmission requirements",
+      "content": "If you are not eligible for Quick Re-entry you must apply for readmission and submit applicable fees. An applicant for readmission must have an ASU GPA of 2.00 or higher, depending on the ASU school or college and must have left on good academic standing. Students who do not meet this GPA and academic standing requirement may appeal. In these cases, the completed application for readmission may be subject to a due date that is earlier than the application deadline.\nIf a readmission appeal is required, please note that the decisions may take 4-6 weeks.\nNote: You must submit official transcripts from all institutions you attended during your absence from ASU. Official transcripts must be mailed or sent electronically directly to Admission Services by the records office of the issuing institutions. ASU does not accept transcripts sent or carried by hand by applicants themselves or transmitted by fax. Please visit ourcontact page for the mailing address.",
+      "source": "https://admission.asu.edu/apply/first-year/readmission"
+    },
+    {
+      "heading": "Complete the undergraduate admission application.",
+      "content": "ASU accepts online applications only.",
+      "source": "https://admission.asu.edu/apply/first-year/readmission"
+    },
+    {
+      "heading": "Request that your official transcripts be sent directly from your school(s) to Admission Services.",
+      "content": "Upon completion of the semester, request that a final transcript be sent directly to ASU to determine final admission status. If you do not meet readmission requirements for your selected major, you must submit complete transcripts before an admission decision is made. Submit transcripts only from institutions other than ASU.\nNote: Receipt of your final transcript impacts financial aid disbursement and eligibility to register for future classes.\nFind out more abouttransferring credits to ASU.",
+      "source": "https://admission.asu.edu/apply/first-year/readmission"
+    },
+    {
+      "heading": "Disqualification",
+      "content": "If you have been academically disqualified from ASU, you will need to wait for at least one fall or spring semester to pass immediately following your disqualification before applying for readmission. Some ASU colleges or schools may require you to wait for a longer period. Contact thecollege or schoolof your desired major for more information.",
+      "source": "https://admission.asu.edu/apply/first-year/readmission"
+    },
+    {
+      "heading": "Undergraduate readmission contact information and office locations",
+      "content": "Phone:480-965-7788Fax:480-965-3610Location:Student Services Building,room 112, Tempe campus",
+      "source": "https://admission.asu.edu/apply/first-year/readmission"
+    },
+    {
+      "heading": "Frequently asked questions about readmission",
+      "content": "Am I eligible for Quick Re-entry?\nIf you’re an undergraduate degree-seeking student who has attended ASU before but have not been enrolled for up to seven consecutive fall or spring semesters, you are eligible for Quick Re-entry. If you haven’t been enrolled at ASU for eight or more semesters, you are not eligible for Quick Re-entry and must apply for readmission.\nHow do I know if I have to reapply for admission?\nIf you have not been enrolled at ASU for eight or more semesters, you have to apply for readmission and submit all applicable fees. If you have not been enrolled at ASU for one or two fall or spring semesters, you are eligible to return through Quick Re-entry.\nAre readmission requirements different than when I was first admitted?\nThey may be, depending on when you were first admitted. ASU admission requirements change from time to time, so the admission standards you met previously may be different than they are currently.\nView more FAQs",
+      "source": "https://admission.asu.edu/apply/first-year/readmission"
+    },
+    {
+      "heading": "Transfer students",
+      "content": "Select Section",
+      "source": "https://admission.asu.edu/transfer/apply"
+    },
+    {
+      "heading": "Transfer and second bachelor's student admission requirements",
+      "content": "A transfer applicant is a student who has attended one or more colleges or universities and has completed 12 or more transferable semester credits post-high school. Students with fewer than 12 transferable credits are considered incoming first-year students.",
+      "source": "https://admission.asu.edu/transfer/apply"
+    },
+    {
+      "heading": "Competency requirement",
+      "content": "You must have completed one of the following:\nGraduated from high school.\nEarned a GED.",
+      "source": "https://admission.asu.edu/transfer/apply"
+    },
+    {
+      "heading": "The ASU transfer student admission process",
+      "content": "Follow these steps to apply to Arizona State University as a transfer student.",
+      "source": "https://admission.asu.edu/transfer/apply"
+    },
+    {
+      "heading": "Complete the undergraduate application for admission",
+      "content": "Apply online withASU’s Application for Admission. Application fees are nonrefundable.\nASU’s Application for Admission\nApplying to multiple schools? ASU also accepts theTransfer Common Application. ASU does not have a preference for which application you use to apply, and we do not require an essay, self-reported grades, or personal statement for either of these options. You need to submit only one application and fee to be considered for admission to ASU. Application fees are nonrefundable, and any duplicate applications for the same term will be cancelled. If you’ve previously applied to ASU via the Common Application, you must reapply using the ASU application.",
+      "source": "https://admission.asu.edu/transfer/apply"
+    },
+    {
+      "heading": "Submit the nonrefundable transfer application fee",
+      "content": "Arizona residents: $50Domestic nonresidents: $80ASU Online: $70International nonresidents: $85\nYou can pay for the ASU application fee using a credit card (Visa or MasterCard) or eCheck at the time you submit your transfer application or when you log in toMy ASU. Or you can mail a check or money order to Admission Services (payable to Arizona State University) at the address below.\nAdmission Services Applicant ProcessingArizona State UniversityPO Box 871004Tempe, AZ 85287-1004\nIf you applied for admission through theCommon Application, pay the application fee through that application.",
+      "source": "https://admission.asu.edu/transfer/apply"
+    },
+    {
+      "heading": "College or university transcripts",
+      "content": "ASU requires official transcripts from all previous institutions attended in order to process your application. Please contact the registrar's office at your college or university and request your official transcripts be sent directly to Admission Services. Official transcripts delivered by hand will be accepted only if they are sealed in the original envelope provided by the community college or university and bear the university seal and the signature of the registrar of the issuing institution.\nIf your college or university uses Parchment, eSCRIP or National Clearinghouse to send electronic transcripts, please request that your institution sends us your official transcripts by choosing Arizona State University on the request form.\nUpon graduation or completion of your final semester at your current school,request a final transcript be sent directly to ASU Admission Servicesto determine final admission status. Receipt of your final transcript impacts financial aid disbursement and yo",
+      "source": "https://admission.asu.edu/transfer/apply"
+    },
+    {
+      "heading": "High school transcripts",
+      "content": "If you haven't completed an associate degree or higher from a regionally accredited university or college you must submit one of the following:\nOfficial high school transcript with a graduation date\nOfficial GED/HiSet transcripts\nAffidavit of Completion of Secondary School Education\nASU accepts hand-delivered official high school transcripts in sealed envelopes from applicants. (ASU does not accept faxed high school transcripts.)\nNOTE: Transfer applicants with 24 or more transferable semester credit hours from a regionally accredited college or university, including previously completed ASU credits, and who will be 22 or older by the start of the requested semester of admission, will not be required to submit a high school transcript for admission. Once all prior college or university transcripts and outstanding admission items are received and verified, the high school transcript requirement will be waived. Transfer applicants are required to have graduated from an approved high schoo",
+      "source": "https://admission.asu.edu/transfer/apply"
+    },
+    {
+      "heading": "Test scores",
+      "content": "If applicable, have your ACT or SAT scores sent directly to ASU. If you have taken AP, IB or CLEP exams, request your scores be sent directly to ASU.\nHave your test scores (e.g., ACT, SAT, TOEFL) and official high school or college transcripts sent from the issuing institution to the address below.\nAdmission Services Applicant ProcessingArizona State UniversityPO Box 871004Tempe, AZ 85287-1004",
+      "source": "https://admission.asu.edu/transfer/apply"
+    },
+    {
+      "heading": "Monitor application status on My ASU",
+      "content": "Once all application items, including the application fee and official transcripts, are received and processed, your application will move into review for admission. Please allow at least two to four weeks to receive an admission decision. Be sure to monitorMy ASUregularly for updates to your application status, including any additional items that may be requested during your application review.",
+      "source": "https://admission.asu.edu/transfer/apply"
+    },
+    {
+      "heading": "Fill out the FAFSA",
+      "content": "TheFree Application for Federal Student Aidis used to award grants, loans, Federal Work-Study and certain scholarships. We encourage you to compare financial aid and college costs. ASU’s Federal School Code is 001081.\nSubmit your completed FAFSA by ASU’s Jan. 15 priority filing date to be considered for the most need-based aid.",
+      "source": "https://admission.asu.edu/transfer/apply"
+    },
+    {
+      "heading": "Schedule a transfer appointment",
+      "content": "Make a half-hour appointment with an ASU transfer specialist or college representative to learn more about studying at ASU and get all your questions answered.\nSchedule an appointment",
+      "source": "https://admission.asu.edu/transfer/apply"
+    },
+    {
+      "heading": "Frequently asked questions about transferring to ASU",
+      "content": "Use thisinfographicto help guide you through the transfer requirements at ASU.\nWhen should I apply to ASU? What are the application deadlines?\nASU uses a rolling admission process that allows for a flexible time frame. ASU typically recommends that students start their steps to apply at least one semester prior to their starting term at ASU. It may take approximately two to six weeks to receive an admission decision once all requested materials are received. Although there are no “hard” deadlines to apply to ASU, there are a few priority dates to keep in mind if you’d like to maximize your opportunities for financial aid. You can review these dates, as well as admission requirements and steps to apply on this page.\nI transferred credits from one college or university to another. Which transcripts need to be sent to ASU?\nAll of them. Arizona State University requires official transcripts from all colleges and universities you attended, regardless of where you transferred the credit. Tra",
+      "source": "https://admission.asu.edu/transfer/apply"
+    },
+    {
+      "heading": "Course competency requirements",
+      "content": "To be admitted to ASU, you need the following coursework:\n4 years math\n4 years English (non-ESL/ELL courses)\n3 years lab sciences (1 year each from biology, chemistry, earth science, integrated sciences or physics)\n2 years social sciences (including 1 year American history)\n2 years same second language\n1 year fine arts or 1 year career and technical education",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "Aptitude requirements",
+      "content": "To be admitted to ASU, you will need one of the following:\ntop 25% in high school graduating class\n3.00 GPA in competency courses (4.00 = \"A\")\nACT: 22 (24 nonresidents)\nSAT: 1120 (1180 nonresidents)\nThese are the general university admission requirements. Students who do not meet these aptitude requirements may be reviewed individually before a final admission decision is made. Some degree programs have higher aptitude requirements. To find the requirements for your specific program, please visitASU’s Degree Search.\nApplicants must successfully complete the ASU competency requirements. Admission may be granted with one deficiency in no more than two competency areas. Deficiencies cannot be in both math and laboratory science. Students must earn a minimum 2.00 in each subject area. Most competencies may also be met by test scores or college courses. Seedetailed competency requirementsfor more information.",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "Complete an undergraduate admission application",
+      "content": "Apply online withASU’s Application for AdmissionorCommon Application. You need to submit only one application to be considered for admission to ASU.\nTo expedite the admission decision, self-report your high school grades in the application.\nChoose to not self-report → quicker application process, but takes a little longer for an admission decision.\nChoose to self-report → application takes longer to complete, but the admission decision comes much faster.\nASU does not have a preference for which application you use to apply, and we do not require an essay or personal statement for either of these options.\nASU’s Application for AdmissionCommon Application",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "Submit the nonrefundable application fee",
+      "content": "Arizona residents: $50Domestic nonresidents: $80ASU Online: $70International nonresidents: $85\nYou can pay using a credit card (Visa or Mastercard) or eCheck at the time you submit your application or when you log in toMy ASU. Or you can mail a check or money order to Admission Services (payable to Arizona State University) at the address below.\nAdmission Services Applicant ProcessingArizona State UniversityPO Box 871004Tempe, AZ 85287-1004\nIf you applied for admission through theCommon Application, pay the application fee through that application.",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "Fee waivers for Arizona residents",
+      "content": "There is no form, paper or code to submit for an application fee waiver. If you are an Arizona resident and your financial circumstances qualify you for an application fee waiver, you will answer a series of questions in the application that will automatically qualify you and post to your account.",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "Transcripts",
+      "content": "If you do not self-report your high school grades in the application, you must have your high school send anofficial copy of your transcriptsto ASU.\nIf you have earned college or university credit, request to have yourofficial transcriptssent to ASU from the issuing institution.",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "ACT or SAT scores (optional)",
+      "content": "ACT or SAT scores are not required for admission, but may be submitted for ASU course placement or as supplemental information. Have your scores sent to ASU fromACTorCollege Boardwhen you register for the test. Learn more about sending your test scores to ASU inour FAQ section.",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "Check application status",
+      "content": "Once you’ve completed all these steps, ASU will review your application. To see if you have any missing items and to review your admission status, sign in to My ASU using your ASURITE UserID, which is sent to you after you apply for admission.\nCheck application status",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "Here are important deadlines you need to know for fall 2026",
+      "content": "To help you stay on track with the admission and financial aid processes, here are the important deadlines you need to know.",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "Priority admission date",
+      "content": "ASU’s fall 2026 application for admission opens in early July.\nComplete yourapplication for fall 2026 admissionby theNov. 1 priority admission dateto ensure you're considered for the maximum amount of scholarship opportunities.",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "Regular admission date",
+      "content": "ASU’s regular admissiondate is Jan. 15,2026.  Make sure to complete your fall 2026 admission application by this date.",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "ASU’s Scholarship Universe",
+      "content": "ASU’s Scholarship Universe opens for admitted students Oct. 1, 2025. Students can build their profile, match with and apply for scholarships.",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "FAFSA priority date",
+      "content": "The 2026–2027Free Application for Federal Student Aidis available beginning Oct. 1, 2025. Submit your completed FAFSA by ASU’s Jan. 15 priority filing date to be considered for the most need-based aid.\nASU’s Federal School Code is 001081.",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "Obama Scholars Program priority date",
+      "content": "Obama Scholars Program\nTo be considered for theObama Scholars Program, you must submit a completed application for admission, including application fee or waiver, official transcripts, and the FAFSA, byJan. 15.",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "Arizona Promise Program priority date",
+      "content": "Arizona Promise Program\nTo be considered for theArizona Promise Program, you must submit a completed application for admission, including application fee or waiver, official transcripts, and the FAFSA, byApril 1, 2026. The sooner you complete all these items, the sooner you receive your notification.",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "New American University Scholarships",
+      "content": "New American University Scholarships are awarded in late fall. Students are automatically considered for NAMU awards (there is no additional application). Submitting your test scores is encouraged.\nStudents will be notified by letter and email if NAMU is awarded.",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "New Student Orientation Experience",
+      "content": "Through ASU’s New Student Orientation Experience, accessed online atlinks.asu.edu/nsoeor inMy ASU, you will prepare to take classes by completing essential next steps for enrollment.\nThere are three steps as part of the New Student Orientation Experience:\nASU Essentials (opens in October).\nAcademic Orientation Session (select your date now for a session in spring or summer).\nASU Ready (opens mid-summer).",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "Higher admission requirements",
+      "content": "If your first-choice major has higher requirements, you will be instructed to select a second major without higher requirements.",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "Common Application",
+      "content": "ASU accepts theCommon Applicationand our ownonline applicationfor incoming first-year students. Only one application will be accepted, with no preference between the ASU application and the Common Application. If two applications are submitted, one will be canceled in our system. Application fees are nonrefundable.",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "Battery average score:",
+      "content": "50 or above for tests taken between 1998 and 2001.\n500 or above for tests taken between 2002 and 2013.\n170 or above for tests taken after 2013.",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "TASC (Test Assessing Secondary Completion)*",
+      "content": "Minimum total score of 2700.\nMinimum score of 500 on each of the five content areas.\nScore of 2 or above on essay.\nContact an admission rep",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "California High School Proficiency Examination",
+      "content": "The California High School Proficiency Examination and other high school equivalency diplomas are recognized as high school diplomas, but do not satisfy course competency and aptitude requirements needed for admission. Students should submit their diploma to show completion of high school, but will also need to submit additional high school transcripts or SAT or ACT scores to satisfy course competency and aptitude requirements for admission. Alternatively, enrollment and successful completion of 24 semester credits with a 2.75 minimum GPA throughEarned Admission, or completion of 24 or more college credits from a regionally accredited college or university with a minimum of 2.50 cumulative GPA on a 4.00 scale may be used to satisfy requirements for admission.",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "Get a jump-start on your college experience",
+      "content": "Now is the perfect time to imagine what your future will look like, and ASU is here to help you get there. See how you can start earning scholarship money, find the perfect degree program and campus, and more — all while you’re in high school.\nStart now",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "Frequently asked questions about applying to college",
+      "content": "When should I apply to college as a first-year student?\nThe ASU application opens on or around July 1 each year. You are encouraged to apply to ASU as early as possible. Nov. 1 is ASU’s priority admission date, and Jan. 15 is ASU’s regular admission date. The earlier you apply, the earlier you’ll receive an admission decision and the more likely you’ll be to secure the most financial aid possible.\nIs it OK to submit applications to several different universities?\nYes, you should apply to all the universities you are interested in possibly attending. Just be aware that universities charge application fees, which can add up. Many universities are part of theCommon Application, including ASU, which can save you time by using the information you enter once for several applications.\nOther than the admission application, what information will I need to provide to complete the application process?\nIn addition to the application, you will need to submit the nonrefundable application fee, as we",
+      "source": "https://admission.asu.edu/apply/first-year/admission"
+    },
+    {
+      "heading": "First-year student",
+      "content": "Select Section",
+      "source": "https://admission.asu.edu/apply/first-year/admitted/cancel-defer"
+    },
+    {
+      "heading": "Canceling admission to ASU",
+      "content": "The steps on this page are forapplicants and admitted undergraduate studentswho want to cancel their admissionbefore the semester begins.\nIf the semester has already started and you’re enrolled in classes, you mustformally withdraw from ASUinstead.",
+      "source": "https://admission.asu.edu/apply/first-year/admitted/cancel-defer"
+    },
+    {
+      "heading": "What is deferred admission?",
+      "content": "Deferred admission allows you tostart at ASU in a later semesterthan the one you were originally admitted to.\nAdmission isguaranteed to the university, butnot necessarily to your original major or program.\nYou may requesta deferment.\nDeferment may be granted for up to:Five terms (2.5 years)for some students (US students doing religious volunteer work or military service)One yearfor most other students including international students on an F-1 visa\nFive terms (2.5 years)for some students (US students doing religious volunteer work or military service)\nOne yearfor most other students including international students on an F-1 visa\nYoucannot attend another college or universityduring your deferment.\nIf you defer and plan to return in a different semester than approved, contactAdmission Services.",
+      "source": "https://admission.asu.edu/apply/first-year/admitted/cancel-defer"
+    },
+    {
+      "heading": "For international students:",
+      "content": "English proficiency test scores must still be validat the start of the new term and before I-20 is issued.\nTest scores are valid fortwo years from the test date.\nSee full English Proficiency details:English Proficiency requirements\nIf you plan to attend ASU in adifferent semesterthan your approved deferment, contactAdmission Services.",
+      "source": "https://admission.asu.edu/apply/first-year/admitted/cancel-defer"
+    },
+    {
+      "heading": "When can I defer my admission?",
+      "content": "You must request a defermentat least two weeks beforethe first day of classes in your original semester.\nIf you haven’t received an admission decision yet,please contact your personal admission representative.",
+      "source": "https://admission.asu.edu/apply/first-year/admitted/cancel-defer"
+    },
+    {
+      "heading": "Why should I defer my admission?",
+      "content": "You should defer your admission if you need to delay starting at ASU.Common reasons include:\nReligious volunteer work\nVolunteer service\nU.S. military service\nInternational military service (for U.S. or non-U.S. citizens)\nStudent Visa Denial or inability to obtain a visa appointment\nFinancial or personal reasons*",
+      "source": "https://admission.asu.edu/apply/first-year/admitted/cancel-defer"
+    },
+    {
+      "heading": "Important note for scholarship recipients",
+      "content": "If you are deferring admission forfinancial or personal reasonsand have a scholarship, you must also complete thescholarship deferment formthroughFinancial Aid and Scholarship Services. Approval is required.",
+      "source": "https://admission.asu.edu/apply/first-year/admitted/cancel-defer"
+    },
+    {
+      "heading": "Submit your deferment application",
+      "content": "If you want to defer your admission to a later semester:\nWithdraw from classes(if registered)\nSubmit your deferral request at least two weeks beforethe first day of classes\nRequests received after the deadlinewill not be approved. You’ll need to submit a new application.\nDeferral form\nCan’t access the form? Emaildeferugadmissions@asu.eduwith:\nYour ASU ID\nYour reason for requesting a deferment\nThe term you wish to enroll\nSee Step 3 for important information about scholarships and financial aid.",
+      "source": "https://admission.asu.edu/apply/first-year/admitted/cancel-defer"
+    },
+    {
+      "heading": "Defer your scholarships and financial aid",
+      "content": "Once your admission deferment is approved, yourASU scholarships will be automatically deferred—exceptif your deferment is forpersonal or financial reasons.\nIn those cases, your scholarshipwill not be automatically approved, and you must submit ascholarship deferment formtoFinancial Aid and Scholarship Servicesfor review.\nIf any scholarships or financial aid have already been disbursed,you must return those funds.\nPrivate scholarshipscannot be deferred by ASU.You must contact yourscholarship sponsor directlyto request a deferment. The sponsor will decide whether to approve it.",
+      "source": "https://admission.asu.edu/apply/first-year/admitted/cancel-defer"
+    },
+    {
+      "heading": "Have your final transcripts sent to ASU",
+      "content": "Requestofficial transcriptsfromevery school you’ve attended.\nTranscripts must be:\nSentdirectly from the schoolto ASU (by mail or electronically)\nSealed in the original envelopeif hand-delivered\nNot fax— ASU does not accept faxed transcripts\nHigh school transcripts must include yourGPAandgraduation date.\nNon-English transcripts must include anEnglish translation.\nFor full details on official transcript requirements, visit:admission.asu.edu/apply/transcripts\nMailing address for all campuses:\nAdmission Services\nArizona State University\nPO Box 870112\nTempe, AZ 85287-0112",
+      "source": "https://admission.asu.edu/apply/first-year/admitted/cancel-defer"
+    },
+    {
+      "heading": "Conditions of deferring your admission",
+      "content": "Deferments are based on your situation and can be approved forup to five terms(2.5 years for U.S. citizens on religious missions or military service).\nYoumay not attend another schoolduring your deferment. ASU may check enrollment through theNational Student Clearinghouse.\nEach deferment is reviewed individually based on your reason for requesting it.\nChanges to deferment not approved by the Financial Aid and Scholarship Servicesmay result in theloss of scholarships or program eligibility.\nYou may still haveoutstanding charges or Priority Tasks. Log in toMy ASUto review your account and avoidcollection activity.\nDefer your admission",
+      "source": "https://admission.asu.edu/apply/first-year/admitted/cancel-defer"
+    },
+    {
+      "heading": "F-1 undergraduate international students:",
+      "content": "You may defer your admission forup to one year.\nYou must obtain anew I-20 with updated program start date.  You may be required to submit updated financial documentsfor re-issuance of your I-20. After your request for academic deferral is approved, your I-20 documents will be reviewed.\nYourEnglish Proficiency test scores must still be validat the start of your new term and before your I-20 issuance (scores are valid for two years).\nYoucannot attend another institutionduring your deferment.\nAny changes to your deferment may affect yourscholarship or program status.\nContactASUinternational@asu.eduto speak with your international coordinator.",
+      "source": "https://admission.asu.edu/apply/first-year/admitted/cancel-defer"
+    },
+    {
+      "heading": "Incoming first-year students",
+      "content": "Your enrollment deposit of $300 will be added to your future bill.\nYour enrollment deposit of $300 will be added to your future bill.\nYou may start working your way through ASU's four-partNew Student Experience— begin with \"Step 1: ASU Essentials.\"\nYou may start working your way through ASU's four-partNew Student Experience— begin with \"Step 1: ASU Essentials.\"\nConfirm your meal plan andhousing.\nConfirm your meal plan andhousing.\nTake themath placement assessment.\nTake themath placement assessment.\nSubmit the measles, mumps and rubellaimmunization form, if you haven't already.\nSubmit the measles, mumps and rubellaimmunization form, if you haven't already.\nGet yourASU ID card, unless you already have one.\nGet yourASU ID card, unless you already have one.",
+      "source": "https://admission.asu.edu/apply/first-year/admitted/cancel-defer"
+    },
+    {
+      "heading": "To reinstate a scholarship or program:",
+      "content": "If you need to reinstate a scholarship or program, you must submit areinstatement request format least 30 days prior to the first day of the semester.\nIf you need to reinstate a scholarship or program, you must submit areinstatement request format least 30 days prior to the first day of the semester.\nFinancial Aid and Scholarship Services will review your request and supporting documentation to determine whether you are eligible for the reinstatement of your scholarship or program.\nFinancial Aid and Scholarship Services will review your request and supporting documentation to determine whether you are eligible for the reinstatement of your scholarship or program.",
+      "source": "https://admission.asu.edu/apply/first-year/admitted/cancel-defer"
+    },
+    {
+      "heading": "Incoming transfer students:",
+      "content": "Contact youracademic advisorso you'll be ready to select classes.\nContact youracademic advisorso you'll be ready to select classes.\nSubmit the measles, mumps and rubellaimmunization form, if you haven't already.\nSubmit the measles, mumps and rubellaimmunization form, if you haven't already.\nGet yourASU ID card, unless you already have one.\nGet yourASU ID card, unless you already have one.",
+      "source": "https://admission.asu.edu/apply/first-year/admitted/cancel-defer"
+    },
+    {
+      "heading": "Admissions overview",
+      "content": "High school seniors apply for Barrett Lower Division consideration.Lower Divisionis a four-year honors college experience that integrates into any undergraduate degree program across ASU’s four metropolitan Phoenix campuses -Downtown Phoenix,Polytechnic,TempeandWest Valley. Students who took time off after high school, did not attend another college or university, and are entering ASU for the first time, are also eligible for Barrett Lower Division enrollment.",
+      "source": "https://barretthonors.asu.edu/admissions/first-year-student"
+    },
+    {
+      "heading": "When to apply",
+      "content": "Barrett acceptance decisions are non-binding and may be declined without penalty. Prospective students may apply only once to Barrett for any given semester. High school seniors who are not extended an offer of admission may enroll at ASU and then re-apply during the fall to begin in Barrett the second semester of their first year at the university.\nProspective students should apply to ASU at least 4 weeks before their preferred Barrett deadline.\nAll times below reflect Mountain Standard Time (MST).",
+      "source": "https://barretthonors.asu.edu/admissions/first-year-student"
+    },
+    {
+      "heading": "Test optional",
+      "content": "Barrett accepts but does not require ACT/SAT scores. Scores reported to the university will not be considered. Instead, prospective students will have the opportunity to self-report results on the Beyond the Classroom page of their honors college application and share why their scores make them a good fit for Barrett.",
+      "source": "https://barretthonors.asu.edu/admissions/first-year-student"
+    },
+    {
+      "heading": "Mind the deadlines",
+      "content": "Prospective students should be mindful of deadlines and work to ensure that a complete Barrett application is on file by the appropriate date. A Barrett application is complete when:\nIt has been submitted, not just saved.\nBoth required letters of recommendation have been received by Barrett.\nThe student has been admitted to an Arizona State University undergraduate degree program at the ASU Downtown Phoenix, Polytechnic, Tempe or West Valley campus.*\n*Though a Barrett application may be started and even submitted before ASU admission is conferred, it cannot go to evaluation until university acceptance is formally awarded. Apply to ASU accordingly.\nStudents who submit an application in time for a particular deadline will receive a short grace period for missing letters of recommendation to be received and for ASU admission to be processed.",
+      "source": "https://barretthonors.asu.edu/admissions/first-year-student"
+    },
+    {
+      "heading": "Apply to ASU",
+      "content": "Students interested in Barrett must first apply to Arizona State University and then may begin the separate and free Barrett application.\nProspective students should apply to ASU at least 4 weeks before their preferred Barrett deadline.\nWhen completing the ASU application, self-reporting grades will result in a significantly faster university decision. The Common Application is another option to apply to ASU.\nASU ApplicationCommon Application\nWhen a student applies for ASU admission, an ASURITE ID is issued. Students must then activate their ASURITE ID, which includes identifying a password. The ASURITE ID and password are required to begin the free Barrett application.\nASURITE activation",
+      "source": "https://barretthonors.asu.edu/admissions/first-year-student"
+    },
+    {
+      "heading": "Submit your Barrett application",
+      "content": "All incoming first-year ASU students apply for BarrettLower Divisionconsideration, regardless of AP/IB/dual enrollment credits.\nThe Barrett application does not need to be completed in one sitting. A student may start, save their work, exit, and then return at a later date to finish and submit the application ahead of the appropriate deadline. After starting the application, a student may re-access it via the \"Apply now\" button or through the Barrett Application Status area of their My ASU webpage.\nFor the best application experience, use the most current version of your internet browser.\nApply now",
+      "source": "https://barretthonors.asu.edu/admissions/first-year-student"
+    },
+    {
+      "heading": "Track your Barrett application",
+      "content": "After submission, candidates may monitor the status of their application through the Barrett Application Status area of theirMy ASU webpage. This includes checking the standing of their recommendation letters, sending reminder emails to their recommenders, and even replacing non-responsive letter writers. The Barrett decision letter also posts to this section.",
+      "source": "https://barretthonors.asu.edu/admissions/first-year-student"
+    },
+    {
+      "heading": "Barrett application",
+      "content": "For the best application experience, use the most current version of your internet browser.\nApply now",
+      "source": "https://barretthonors.asu.edu/admissions/first-year-student"
+    },
+    {
+      "heading": "Submityour application.",
+      "content": "Our Visiting University Student application is streamlined, taking only 10 to 15 minutes to complete. Decisions are made within 24 to 48 hours.",
+      "source": "https://admission.asu.edu/visiting"
+    },
+    {
+      "heading": "Order yourASU transcript.",
+      "content": "Use this official document to submit to your home institution and apply toward your degree.",
+      "source": "https://admission.asu.edu/visiting"
+    },
+    {
+      "heading": "Frequently asked questions about becoming a first-year student at ASU",
+      "content": "How do I decide what schools I might want to attend?\nFirst you should consider a school’s location. Do you want to go to college nearby or out of state? You should then find out if a school you are interested in offers the degree program you want to study. Also consider what type of financial aid you might expect to receive. Finally, take a tour of the campus to help you decide if the school is a good fit for you.\nWhat questions will the admission application ask?\nThe ASU admission application asks various questions including your contact information and the major and campus you would like to attend. It also asks you if you will self-report your high school grades. Self-reporting is recommended because it will greatly speed up the time it takes to receive an admission decision. If you are unable or choose not to self-report your grades, you can have your school submit your official transcripts to ASU.\nHow do I pick a major?\nIf you know what you want to study, visit ASU’sdegree pageto s",
+      "source": "https://admission.asu.edu/first-year/highschool"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://admission.asu.edu/apply/international/graduate",
+      "title": "International graduate student | Admission | ASU",
+      "relevance_score": 45
+    },
+    {
+      "url": "https://admission.asu.edu/apply/international/transfer",
+      "title": "International transfer student | Admission | ASU",
+      "relevance_score": 37
+    },
+    {
+      "url": "https://admission.asu.edu/apply/international/first-year",
+      "title": "International first-year student | Admission | ASU",
+      "relevance_score": 34
+    },
+    {
+      "url": "https://admission.asu.edu/apply/first-year/readmission",
+      "title": "Undergraduate readmission | Admission | ASU",
+      "relevance_score": 23
+    },
+    {
+      "url": "https://admission.asu.edu/transfer/apply",
+      "title": "Transfer student admission | Admission | ASU",
+      "relevance_score": 21
+    },
+    {
+      "url": "https://admission.asu.edu/apply/first-year/admission",
+      "title": "First-year admission requirements | Admission | ASU",
+      "relevance_score": 19
+    },
+    {
+      "url": "https://admission.asu.edu/first-year/apply",
+      "title": "First-year admission requirements | Admission | ASU",
+      "relevance_score": 19
+    },
+    {
+      "url": "https://admission.asu.edu/apply/first-year/admitted/cancel-defer",
+      "title": "Cancel or defer undergrad admission | Admission | ASU",
+      "relevance_score": 8
+    },
+    {
+      "url": "https://barretthonors.asu.edu/admissions/first-year-student",
+      "title": "First-Year Student Admissions | Barrett, The Honors College | ASU",
+      "relevance_score": 6
+    },
+    {
+      "url": "https://admission.asu.edu/visiting",
+      "title": "Visiting university student | Admission | ASU",
+      "relevance_score": 4
+    },
+    {
+      "url": "https://admission.asu.edu/first-year/highschool",
+      "title": "Prepare for college | Admission | ASU",
+      "relevance_score": 3
+    }
+  ],
+  "_metadata": {
+    "scraped_at": "2026-03-14T17:37:04.424910+00:00",
+    "duration_seconds": 507.08,
+    "start_url": "https://admission.asu.edu",
+    "program_hint": "first-year",
+    "mode": "crawl",
+    "pages_crawled": 11,
+    "total_text_length": 124873
+  }
+}
